@@ -356,7 +356,7 @@ body{
 
 /* CARD */
 .card {
-    width: 240px;                  
+    width: 250px;                  
     border-radius: 10px;
     text-align: center;
     box-shadow: 0 0 10px rgba(125,0,255,0.2);
